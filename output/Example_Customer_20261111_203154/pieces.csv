@@ -1,0 +1,27 @@
+﻿run_id,customer,piece_id,drawer,insert_type,item_id,item,kind,shape,stack_units,stack_height_in,center_x_in,center_y_in,body_center_x_in,body_center_y_in,handle_direction,rotated_90,width_in,depth_in,x0_in,y0_in,x1_in,y1_in
+Example_Customer_20261111_203154,Example_Customer,1,Deep-1,foam,BOWL_A,Bowl,bowl,round,4,5.75,3.737,7.3,3.737,7.3,,0,6.5,6.5,0.488,4.05,6.988,10.55
+Example_Customer_20261111_203154,Example_Customer,2,Deep-1,foam,BOWL_A,Bowl,bowl,round,4,5.75,10.738,7.3,10.738,7.3,,0,6.5,6.5,7.487,4.05,13.987,10.55
+Example_Customer_20261111_203154,Example_Customer,3,Deep-1,foam,BOWL_A,Bowl,bowl,round,3,4.75,17.738,7.3,17.738,7.3,,0,6.5,6.5,14.488,4.05,20.988,10.55
+Example_Customer_20261111_203154,Example_Customer,4,Deep-1,foam,BOWL_A,Bowl,bowl,round,3,4.75,24.738,7.3,24.738,7.3,,0,6.5,6.5,21.488,4.05,27.988,10.55
+Example_Customer_20261111_203154,Example_Customer,5,Deep-1,foam,DINNER_PLATE_A,Dinner plate,plate,round,7,4.0,5.775,16.425,5.775,16.425,,0,10.75,10.75,0.4,11.05,11.15,21.8
+Example_Customer_20261111_203154,Example_Customer,6,Deep-1,foam,DINNER_PLATE_A,Dinner plate,plate,round,7,4.0,17.025,16.425,17.025,16.425,,0,10.75,10.75,11.65,11.05,22.4,21.8
+Example_Customer_20261111_203154,Example_Customer,7,Mid-2,peg,MUG_A,Mug,mug,rect,1,3.9,2.5,3.5,2.5,2.9,+Y (toward back),1,3.3,4.5,0.85,1.25,4.15,5.75
+Example_Customer_20261111_203154,Example_Customer,8,Mid-2,peg,MUG_A,Mug,mug,rect,1,3.9,2.5,8.5,2.5,7.9,+Y (toward back),1,3.3,4.5,0.85,6.25,4.15,10.75
+Example_Customer_20261111_203154,Example_Customer,9,Mid-2,peg,MUG_A,Mug,mug,rect,1,3.9,2.5,13.5,2.5,12.9,+Y (toward back),1,3.3,4.5,0.85,11.25,4.15,15.75
+Example_Customer_20261111_203154,Example_Customer,10,Mid-2,peg,MUG_A,Mug,mug,rect,1,3.9,2.5,18.5,2.5,17.9,+Y (toward back),1,3.3,4.5,0.85,16.25,4.15,20.75
+Example_Customer_20261111_203154,Example_Customer,11,Mid-2,peg,MUG_A,Mug,mug,rect,1,3.9,6.5,3.5,6.5,2.9,+Y (toward back),1,3.3,4.5,4.85,1.25,8.15,5.75
+Example_Customer_20261111_203154,Example_Customer,12,Mid-2,peg,MUG_A,Mug,mug,rect,1,3.9,6.5,8.5,6.5,7.9,+Y (toward back),1,3.3,4.5,4.85,6.25,8.15,10.75
+Example_Customer_20261111_203154,Example_Customer,13,Mid-2,peg,MUG_A,Mug,mug,rect,1,3.9,6.5,13.5,6.5,12.9,+Y (toward back),1,3.3,4.5,4.85,11.25,8.15,15.75
+Example_Customer_20261111_203154,Example_Customer,14,Mid-2,peg,MUG_A,Mug,mug,rect,1,3.9,6.5,18.5,6.5,17.9,+Y (toward back),1,3.3,4.5,4.85,16.25,8.15,20.75
+Example_Customer_20261111_203154,Example_Customer,15,Mid-2,peg,MUG_A,Mug,mug,rect,1,3.9,10.5,8.5,10.5,7.9,+Y (toward back),1,3.3,4.5,8.85,6.25,12.15,10.75
+Example_Customer_20261111_203154,Example_Customer,16,Mid-2,peg,MUG_A,Mug,mug,rect,1,3.9,10.5,13.5,10.5,12.9,+Y (toward back),1,3.3,4.5,8.85,11.25,12.15,15.75
+Example_Customer_20261111_203154,Example_Customer,17,Mid-2,peg,MUG_A,Mug,mug,rect,1,3.9,10.5,18.5,10.5,17.9,+Y (toward back),1,3.3,4.5,8.85,16.25,12.15,20.75
+Example_Customer_20261111_203154,Example_Customer,18,Mid-2,peg,MUG_A,Mug,mug,rect,1,3.9,14.5,8.5,14.5,7.9,+Y (toward back),1,3.3,4.5,12.85,6.25,16.15,10.75
+Example_Customer_20261111_203154,Example_Customer,19,Mid-2,peg,MUG_A,Mug,mug,rect,1,3.9,14.5,13.5,14.5,12.9,+Y (toward back),1,3.3,4.5,12.85,11.25,16.15,15.75
+Example_Customer_20261111_203154,Example_Customer,20,Mid-2,peg,MUG_A,Mug,mug,rect,1,3.9,14.5,18.5,14.5,17.9,+Y (toward back),1,3.3,4.5,12.85,16.25,16.15,20.75
+Example_Customer_20261111_203154,Example_Customer,21,Mid-2,peg,RAMEKIN_A,Ramekin,bowl,round,4,5.4,19.5,19.5,19.5,19.5,,0,4.0,4.0,17.5,17.5,21.5,21.5
+Example_Customer_20261111_203154,Example_Customer,22,Mid-2,peg,RAMEKIN_A,Ramekin,bowl,round,4,5.4,24.5,19.5,24.5,19.5,,0,4.0,4.0,22.5,17.5,26.5,21.5
+Example_Customer_20261111_203154,Example_Customer,23,Mid-2,peg,PLATTER_A,Serving platter,misc,rect,2,1.8,22.5,9.5,22.5,9.5,,1,11.0,15.0,17.0,2.0,28.0,17.0
+Example_Customer_20261111_203154,Example_Customer,24,Shallow-3,foam,SALAD_PLATE_A,Salad plate,plate,round,4,2.0,4.57,6.43,4.57,6.43,,0,8.5,8.5,0.32,2.18,8.82,10.68
+Example_Customer_20261111_203154,Example_Customer,25,Shallow-3,foam,SALAD_PLATE_A,Salad plate,plate,round,5,2.4,4.57,15.43,4.57,15.43,,0,8.5,8.5,0.32,11.18,8.82,19.68
+Example_Customer_20261111_203154,Example_Customer,26,Shallow-3,foam,SALAD_PLATE_A,Salad plate,plate,round,5,2.4,13.57,15.43,13.57,15.43,,0,8.5,8.5,9.32,11.18,17.82,19.68

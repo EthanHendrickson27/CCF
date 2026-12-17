@@ -1,0 +1,5 @@
+﻿run_id,customer,drawer,insert_type,width_in,depth_in,height_in,reserved_for,floor_used_pct,pieces,units
+Example_Customer_20261111_203154,Example_Customer,Deep-1,foam,30.0,22.0,9.0,,60.6,6,28
+Example_Customer_20261111_203154,Example_Customer,Mid-2,peg,30.0,22.0,6.0,,61.3,17,24
+Example_Customer_20261111_203154,Example_Customer,Shallow-3,foam,24.0,20.0,3.5,,45.2,3,14
+Example_Customer_20261111_203154,Example_Customer,Flatware-4,foam,20.0,18.0,3.0,flatware,0.0,0,0

@@ -1,0 +1,3 @@
+﻿run_id,customer,insert_type,gap_min,gap_basis,insert_fit_gap,cutout_offset,wall_thickness_min,wall_thickness_std,tall_wall_rules,top_clearance,insert_corner_radius,cutout_corner_radius,min_cutout_width,bottom_panel,top_panel,pocket_depth,flatware_max_insert_height,grid_pitch,grid_origin_x,grid_origin_y
+Example_Customer_20261215_222738,Example_Customer,foam,0.5,cutout,0.055,0.125,0.41,0.5,,0.5,0.125,0.25,0.38,0.0,0.0,0.0,2.5,0.0,0.0,0.0
+Example_Customer_20261215_222738,Example_Customer,peg,0.5,cutout,0.055,0.125,0.41,0.5,,0.5,0.125,0.25,0.38,0.0,0.0,0.0,2.5,1.0,0.5,0.5

@@ -1,0 +1,8 @@
+﻿run_id,customer,run_time,hard_rules,units_unplaced,unplaced_detail,groups_split,split_detail,drawers_used,wall_shortfall_in,notes
+Example_Customer_20261111_200940,Example_Customer,2026-11-11 20:09:40,PASS,0,,0,,3,0.2,
+Example_Customer_20261111_203154,Example_Customer,2026-11-11 20:31:54,PASS,0,,0,,3,0.2,
+Example_Customer_20261111_203351,Example_Customer,2026-11-11 20:33:51,PASS,0,,0,,3,0.2,
+Example_Customer_20261111_203627,Example_Customer,2026-11-11 20:36:27,PASS,0,,0,,3,0.2,
+Example_Customer_20261111_203640,Example_Customer,2026-11-11 20:36:40,PASS,0,,0,,3,0.2,
+Example_Customer_20261215_221703,Example_Customer,2026-12-15 22:17:03,PASS,0,,0,,3,0.2,
+Example_Customer_20261215_222738,Example_Customer,2026-12-15 22:27:38,PASS,0,,0,,3,0.21,

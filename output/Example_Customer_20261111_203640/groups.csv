@@ -1,0 +1,7 @@
+﻿run_id,customer,drawer,insert_type,item,stack_config,units,tallest_stack_in,preferred_wall_in,wall_left_in,wall_right_in,wall_front_in,wall_back_in,min_wall_in
+Example_Customer_20261111_203640,Example_Customer,Mid-2,peg,Mug,1+1+1+1+1+1+1+1+1+1+1+1+1+1,14,3.9,0.4,0.85,13.85,1.85,0.65,0.65
+Example_Customer_20261111_203640,Example_Customer,Mid-2,peg,Ramekin,4+4,8,5.4,0.47,17.5,3.5,17.5,0.5,0.5
+Example_Customer_20261111_203640,Example_Customer,Mid-2,peg,Serving platter,2,2,1.8,0.29,17.0,2.0,2.0,5.0,2.0
+Example_Customer_20261111_203640,Example_Customer,Deep-1,foam,Dinner plate,7+7,14,4.0,0.4,0.4,7.6,11.05,0.2,0.2
+Example_Customer_20261111_203640,Example_Customer,Deep-1,foam,Bowl,4+4+3+3,14,5.75,0.49,0.49,2.01,4.05,11.45,0.49
+Example_Customer_20261111_203640,Example_Customer,Shallow-3,foam,Salad plate,6+6+2,14,2.8,0.34,0.34,6.16,2.16,0.34,0.34
